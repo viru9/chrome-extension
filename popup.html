@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tab Info Extension</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Tab Info</h1>
+            <div class="version">v1.0.0</div>
+        </div>
+        
+        <div class="tab-info">
+            <div class="info-group">
+                <label>Page Title:</label>
+                <div id="tab-title" class="info-value">Loading...</div>
+            </div>
+            
+            <div class="info-group">
+                <label>Page URL:</label>
+                <div id="tab-url" class="info-value">Loading...</div>
+            </div>
+            
+            <div class="info-group">
+                <label>Domain:</label>
+                <div id="tab-domain" class="info-value">Loading...</div>
+            </div>
+        </div>
+        
+        <div class="actions">
+            <button id="refresh-btn" class="btn btn-primary">Refresh Info</button>
+            <button id="alert-btn" class="btn btn-secondary">Show Alert</button>
+        </div>
+        
+        <div class="footer">
+            <small>Chrome Extension Demo</small>
+        </div>
+    </div>
+    
+    <script src="popup.js"></script>
+</body>
+</html>

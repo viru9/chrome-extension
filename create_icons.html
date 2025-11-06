@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Icon Generator</title>
+</head>
+<body>
+    <canvas id="canvas16" width="16" height="16" style="border:1px solid #000; margin: 5px;"></canvas>
+    <canvas id="canvas48" width="48" height="48" style="border:1px solid #000; margin: 5px;"></canvas>
+    <canvas id="canvas128" width="128" height="128" style="border:1px solid #000; margin: 5px;"></canvas>
+    
+    <script>
+        // Create simple icons programmatically
+        function createIcon(canvasId, size) {
+            const canvas = document.getElementById(canvasId);
+            const ctx = canvas.getContext('2d');
+            
+            // Background gradient
+            const gradient = ctx.createLinearGradient(0, 0, size, size);
+            gradient.addColorStop(0, '#667eea');
+            gradient.addColorStop(1, '#764ba2');
+            
+            ctx.fillStyle = gradient;
+            ctx.fillRect(0, 0, size, size);
+            
+            // Add a simple "T" letter for "Tab Info"
+            ctx.fillStyle = 'white';
+            ctx.font = `bold ${size/2}px Arial`;
+            ctx.textAlign = 'center';
+            ctx.textBaseline = 'middle';
+            ctx.fillText('T', size/2, size/2);
+            
+            // Add border
+            ctx.strokeStyle = 'rgba(255,255,255,0.3)';
+            ctx.lineWidth = 1;
+            ctx.strokeRect(0, 0, size, size);
+            
+            return canvas;
+        }
+        
+        // Create all sizes
+        const canvas16 = createIcon('canvas16', 16);
+        const canvas48 = createIcon('canvas48', 48);
+        const canvas128 = createIcon('canvas128', 128);
+        
+        // Convert to downloadable links
+        setTimeout(() => {
+            console.log('Icons created! Right-click and save each canvas as PNG files:');
+            console.log('- icon16.png (16x16)');
+            console.log('- icon48.png (48x48)');  
+            console.log('- icon128.png (128x128)');
+        }, 100);
+    </script>
+</body>
+</html>

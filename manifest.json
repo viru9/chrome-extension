@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Tab Info Extension",
+  "version": "1.0.0",
+  "description": "A simple Chrome extension that shows current tab information and provides basic interaction features.",
+  "permissions": [
+    "activeTab"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Tab Info Extension",
+    "default_icon": {
+      "16": "icons/icon16.svg",
+      "48": "icons/icon48.svg",
+      "128": "icons/icon128.svg"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.svg",
+    "48": "icons/icon48.svg",
+    "128": "icons/icon128.svg"
+  }
+}
